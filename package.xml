@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>zedx_gazebo_plugin</name>
+  <version>1.0.0</version>
+  <description>Stereolabs ZED X stereo camera Gazebo plugin package</description>
+
+  <maintainer email="haito@robogara.ge">RoboGarage</maintainer>
+
+  <author email="haito@robogarage.com">RoboGarage Team</author>
+
+  <license>Apache 2.0</license>
+
+  <url type="website">https://www.stereolabs.com/products/zed-x</url>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>gazebo_ros</depend>
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>image_transport</depend>
+  <depend>camera_info_manager</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <gazebo_ros plugin_path="${prefix}/lib" gazebo_media_path="${prefix}" gazebo_model_path="${prefix}/models" />
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
